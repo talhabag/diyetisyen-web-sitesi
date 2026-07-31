@@ -18,12 +18,12 @@ function Contact() {
 
           <div className="contact-item">
             <span>Telefon</span>
-            <a href="tel:+905000000000">+90 545 447 68 69</a>
+            <a href="tel:+905454476869">+90 545 447 68 69</a>
           </div>
 
           <div className="contact-item">
             <span>E-posta</span>
-            <a href="mailto:ornek@email.com">ornek@email.com</a>
+            <a href="mailto:dyt.rabiasenaaktas@gmail.com">dyt.rabiasenaaktas@gmail.com</a>
           </div>
 
           <div className="contact-item">
