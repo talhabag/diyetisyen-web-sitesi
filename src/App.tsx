@@ -8,6 +8,7 @@ import Process from './components/Process'
 import FAQ from './components/FAQ'
 import FloatingWhatsApp from './components/FloatingWhatsApp'
 import HeroSlider from './components/HeroSlider'
+import Location from './components/Location'
 
 function App() {
   return (
@@ -21,6 +22,7 @@ function App() {
         <Process />
         <FAQ />
         <Contact />
+        <Location />
         <Footer />
         <FloatingWhatsApp />
       </main>

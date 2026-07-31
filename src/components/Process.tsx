@@ -28,24 +28,52 @@ const processSteps = [
 function Process() {
   return (
     <section className="process-section" id="surec">
+      <div className="process-background-text" aria-hidden="true">
+        SÜREÇ
+      </div>
+
       <div className="process-container">
         <div className="process-heading">
-          <p className="section-label">Danışmanlık Süreci</p>
-          <h2>Süreç nasıl ilerliyor?</h2>
+          <p className="section-label">
+            <span />
+            Danışmanlık Süreci
+          </p>
+
+          <h2>
+            Beslenme yolculuğu
+            <em> adım adım ilerler.</em>
+          </h2>
+
           <p>
             Beslenme danışmanlığı, kişinin ihtiyaçlarının değerlendirilmesiyle
-            başlayan ve düzenli takiple devam eden bir süreçtir.
+            başlayan ve düzenli takiple devam eden kişiye özel bir süreçtir.
           </p>
         </div>
 
-        <div className="process-grid">
+        <div className="process-list">
           {processSteps.map((step) => (
             <article className="process-card" key={step.number}>
-              <span className="process-number">{step.number}</span>
-              <h3>{step.title}</h3>
-              <p>{step.description}</p>
+              <div className="process-card-number">
+                <span>{step.number}</span>
+              </div>
+
+              <div className="process-card-content">
+                <h3>{step.title}</h3>
+                <p>{step.description}</p>
+              </div>
+
+              <div className="process-card-line" aria-hidden="true" />
             </article>
           ))}
+        </div>
+
+        <div className="process-contact">
+          <p>Süreciniz hakkında bilgi almak için iletişime geçebilirsiniz.</p>
+
+          <a href="#iletisim">
+            Görüşme talebi oluştur
+            <span aria-hidden="true">→</span>
+          </a>
         </div>
       </div>
     </section>
